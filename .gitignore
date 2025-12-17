@@ -1,0 +1,5 @@
+# Environment files
+.env
+
+# Old compose backup
+docker-compose.yml-old
